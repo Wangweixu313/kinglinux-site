@@ -1,10 +1,28 @@
 {
-  "version": 20261202,
+  "version": 2026120201,
   "updated": "2026-12-02",
+  "modules": [
+    {
+      "key": "iac",
+      "name": "基础设施与 IaC"
+    },
+    {
+      "key": "microservice",
+      "name": "微服务治理"
+    },
+    {
+      "key": "delivery",
+      "name": "云原生交付"
+    },
+    {
+      "key": "observability",
+      "name": "可观测性"
+    }
+  ],
   "packs": [
     {
       "file": "20261202.json",
-      "sha256": "c4382782e76ab27ae4751732ac1f2d75b8d18a7509c5b9518b824537e2202e6e",
+      "sha256": "29e175ad9cbb0fa36c68c9746fcfa4aff16f944936e36a08c5238e766ead3d75",
       "count": 4
     }
   ]
