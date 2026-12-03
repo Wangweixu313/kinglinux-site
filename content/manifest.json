@@ -1,6 +1,6 @@
 {
-  "version": 2026120201,
-  "updated": "2026-12-02",
+  "version": 2026120301,
+  "updated": "2026-12-03",
   "modules": [
     {
       "key": "iac",
@@ -23,6 +23,11 @@
     {
       "file": "20261202.json",
       "sha256": "29e175ad9cbb0fa36c68c9746fcfa4aff16f944936e36a08c5238e766ead3d75",
+      "count": 4
+    },
+    {
+      "file": "20261203.json",
+      "sha256": "09c8b871b44e4f3f4431c42faf8e21a744585793bfe7177b7eea7e1fe1bd2a9d",
       "count": 4
     }
   ]
