@@ -1,24 +1,6 @@
 {
-  "version": 2026121011,
+  "version": 2026121012,
   "updated": "2026-12-10",
-  "modules": [
-    {
-      "key": "iac",
-      "name": "基础设施与 IaC"
-    },
-    {
-      "key": "microservice",
-      "name": "微服务治理"
-    },
-    {
-      "key": "delivery",
-      "name": "云原生交付"
-    },
-    {
-      "key": "observability",
-      "name": "可观测性"
-    }
-  ],
   "packs": [
     {
       "file": "20261202.json",
@@ -32,65 +14,8 @@
     },
     {
       "kind": "course",
-      "file": "course-2026121001.json",
-      "sha256": "b84424a90e2f466aedd6b9e197a26c0941a2e86a7996256a74fb2c617c5a6710",
-      "dirs": 16,
-      "count": 232,
-      "version": 2026121001
-    },
-    {
-      "kind": "course",
-      "file": "course-2026121003.json",
-      "sha256": "5912a26e7ae3770f8a5e2acf3489b1022e3ddcb62e2aeb19877751627cb8df54",
-      "dirs": 1,
-      "count": 20,
-      "version": 2026121003
-    },
-    {
-      "kind": "course",
-      "file": "course-2026121004.json",
-      "sha256": "ea52e467dcdaffb8c9f2bf97c72ba622761a924ebd74b5a82a61e6e4e5b93c8c",
-      "dirs": [
-        "middleware"
-      ],
-      "version": 2026121004
-    },
-    {
-      "kind": "course",
-      "file": "course-2026121005.json",
-      "sha256": "8eb87a5ed39cfdba369a0bf6ed4a483704cd8cc248272c0125c56fb85e1c4f5f",
-      "dirs": [
-        "bigdata"
-      ],
-      "version": 2026121005
-    },
-    {
-      "kind": "course",
-      "file": "course-2026121006.json",
-      "sha256": "49fff633135372a0dd3922dc4ea7b000371c415807ee091899e0ba210a7af159",
-      "dirs": [
-        "cloudnative"
-      ],
-      "version": 2026121006
-    },
-    {
-      "kind": "course",
-      "file": "course-2026121007.json",
-      "sha256": "908cc379542b70aed47d736ba94b0d84d4b958b1e2c82e48a20430ad60861c45",
-      "dirs": [
-        "middleware",
-        "bigdata",
-        "cloud",
-        "frontend",
-        "python",
-        "security"
-      ],
-      "version": 2026121007
-    },
-    {
-      "kind": "course",
-      "file": "course-2026121008.json",
-      "sha256": "cafe648a9a2148155549d1f076e565838f7e02c6cfe9bedd97e19c3bc8d97131",
+      "file": "course-2026121012.json.gz",
+      "sha256": "50d5ef463d58fe26c4875d1066a7e92d29a60a89c19bcd08ae07a4497659da31",
       "dirs": [
         "cs",
         "frontend",
@@ -109,49 +34,7 @@
         "embedded",
         "ai"
       ],
-      "version": 2026121008
-    },
-    {
-      "kind": "course",
-      "file": "course-2026121009.json",
-      "sha256": "a154d66044491adb852b3fa850d1add5cbf22cff1ae11e6463c254539d2d9d02",
-      "dirs": [
-        "middleware"
-      ],
-      "version": 2026121009
-    },
-    {
-      "kind": "course",
-      "file": "course-2026121010.json",
-      "sha256": "757d444222aec610e734cf19043835ae04b1f170100d327b102fb7e1ca2fa96d",
-      "dirs": [
-        "cs",
-        "frontend",
-        "backend",
-        "python",
-        "database",
-        "middleware",
-        "bigdata",
-        "cloudnative",
-        "cloud",
-        "devops",
-        "security",
-        "testing",
-        "algo",
-        "client",
-        "embedded",
-        "ai"
-      ],
-      "version": 2026121010
-    },
-    {
-      "kind": "course",
-      "file": "course-2026121011.json",
-      "sha256": "2a4c944e607d0f4e4bb7e8624ddd23ee5aea29584810781800ba2eb3d7b1ff2a",
-      "dirs": [
-        "middleware"
-      ],
-      "version": 2026121011
+      "version": 2026121012
     }
   ]
 }
