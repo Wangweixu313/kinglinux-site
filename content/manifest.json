@@ -1,5 +1,5 @@
 {
-  "version": 2026121003,
+  "version": 2026121004,
   "updated": "2026-12-10",
   "modules": [
     {
@@ -45,6 +45,15 @@
       "dirs": 1,
       "count": 20,
       "version": 2026121003
+    },
+    {
+      "kind": "course",
+      "file": "course-2026121004.json",
+      "sha256": "ea52e467dcdaffb8c9f2bf97c72ba622761a924ebd74b5a82a61e6e4e5b93c8c",
+      "dirs": [
+        "middleware"
+      ],
+      "version": 2026121004
     }
   ]
 }
