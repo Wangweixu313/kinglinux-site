@@ -1,5 +1,5 @@
 {
-  "version": 2026121005,
+  "version": 2026121006,
   "updated": "2026-12-10",
   "modules": [
     {
@@ -63,6 +63,15 @@
         "bigdata"
       ],
       "version": 2026121005
+    },
+    {
+      "kind": "course",
+      "file": "course-2026121006.json",
+      "sha256": "49fff633135372a0dd3922dc4ea7b000371c415807ee091899e0ba210a7af159",
+      "dirs": [
+        "cloudnative"
+      ],
+      "version": 2026121006
     }
   ]
 }
