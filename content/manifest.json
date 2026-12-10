@@ -1,5 +1,5 @@
 {
-  "version": 2026121006,
+  "version": 2026121007,
   "updated": "2026-12-10",
   "modules": [
     {
@@ -72,6 +72,20 @@
         "cloudnative"
       ],
       "version": 2026121006
+    },
+    {
+      "kind": "course",
+      "file": "course-2026121007.json",
+      "sha256": "908cc379542b70aed47d736ba94b0d84d4b958b1e2c82e48a20430ad60861c45",
+      "dirs": [
+        "middleware",
+        "bigdata",
+        "cloud",
+        "frontend",
+        "python",
+        "security"
+      ],
+      "version": 2026121007
     }
   ]
 }
