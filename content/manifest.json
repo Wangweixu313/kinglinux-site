@@ -1,6 +1,6 @@
 {
-  "version": 2026120301,
-  "updated": "2026-12-03",
+  "version": 2026121001,
+  "updated": "2026-12-10",
   "modules": [
     {
       "key": "iac",
@@ -29,6 +29,14 @@
       "file": "20261203.json",
       "sha256": "09c8b871b44e4f3f4431c42faf8e21a744585793bfe7177b7eea7e1fe1bd2a9d",
       "count": 4
+    },
+    {
+      "kind": "course",
+      "file": "course-2026121001.json",
+      "sha256": "b84424a90e2f466aedd6b9e197a26c0941a2e86a7996256a74fb2c617c5a6710",
+      "dirs": 16,
+      "count": 232,
+      "version": 2026121001
     }
   ]
 }
