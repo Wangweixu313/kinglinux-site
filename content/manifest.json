@@ -1,5 +1,5 @@
 {
-  "version": 2026121009,
+  "version": 2026121010,
   "updated": "2026-12-10",
   "modules": [
     {
@@ -119,6 +119,30 @@
         "middleware"
       ],
       "version": 2026121009
+    },
+    {
+      "kind": "course",
+      "file": "course-2026121010.json",
+      "sha256": "757d444222aec610e734cf19043835ae04b1f170100d327b102fb7e1ca2fa96d",
+      "dirs": [
+        "cs",
+        "frontend",
+        "backend",
+        "python",
+        "database",
+        "middleware",
+        "bigdata",
+        "cloudnative",
+        "cloud",
+        "devops",
+        "security",
+        "testing",
+        "algo",
+        "client",
+        "embedded",
+        "ai"
+      ],
+      "version": 2026121010
     }
   ]
 }
