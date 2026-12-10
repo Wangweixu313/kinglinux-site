@@ -1,5 +1,5 @@
 {
-  "version": 2026121008,
+  "version": 2026121009,
   "updated": "2026-12-10",
   "modules": [
     {
@@ -110,6 +110,15 @@
         "ai"
       ],
       "version": 2026121008
+    },
+    {
+      "kind": "course",
+      "file": "course-2026121009.json",
+      "sha256": "a154d66044491adb852b3fa850d1add5cbf22cff1ae11e6463c254539d2d9d02",
+      "dirs": [
+        "middleware"
+      ],
+      "version": 2026121009
     }
   ]
 }
