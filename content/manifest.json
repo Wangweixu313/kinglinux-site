@@ -1,5 +1,5 @@
 {
-  "version": 2026121004,
+  "version": 2026121005,
   "updated": "2026-12-10",
   "modules": [
     {
@@ -54,6 +54,15 @@
         "middleware"
       ],
       "version": 2026121004
+    },
+    {
+      "kind": "course",
+      "file": "course-2026121005.json",
+      "sha256": "8eb87a5ed39cfdba369a0bf6ed4a483704cd8cc248272c0125c56fb85e1c4f5f",
+      "dirs": [
+        "bigdata"
+      ],
+      "version": 2026121005
     }
   ]
 }
