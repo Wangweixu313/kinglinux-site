@@ -211,6 +211,12 @@ section{scroll-margin-top:74px}
 .dl-nodes{margin:10px 0 0;font-size:12.5px;color:var(--ink-3);text-align:center;line-height:2}
 .dl-nodes a{margin:0 6px;color:var(--ink-2);text-decoration:none;border-bottom:1px dashed var(--line);padding-bottom:1px}
 .dl-nodes a:hover{color:var(--accent);border-color:var(--accent)}
+.dl-nodes a .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--line-strong);margin-left:4px;vertical-align:middle;transition:background .2s}
+.dl-nodes a.node-ok .dot{background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.16)}
+.dl-nodes a.node-bad{color:var(--ink-3);opacity:.55;border-bottom-color:transparent}
+.dl-nodes a.node-bad .dot{background:#ef4444}
+.dl-help{margin:4px 0 0;font-size:12px;color:var(--ink-3);text-align:center;min-height:18px}
+.dl-help b{color:var(--ink-2);font-weight:600}
 .dl-hash{
   display:flex;align-items:center;gap:10px;margin-top:14px;
   background:#0c0a10;border:1px solid var(--line-strong);border-radius:9px;padding:9px 12px;
@@ -425,8 +431,8 @@ footer{padding:44px 0 56px;border-top:1px solid var(--line)}
       <div class="card">
         <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 2.6 14.6 0 17M12 3.5c-2.6 2.4-2.6 14.6 0 17"/></svg></div>
         <h3>全栈技术 · 十六个方向</h3>
-        <p>计算机基础、前端、后端、<strong>Python 编程</strong>、数据库、中间件与高并发、大数据、云原生、云计算、工程效能、网络安全、测试、算法、客户端、嵌入式、AI。所有方向都从零基础起步、按「认识 → 熟悉 → 掌握 → 精通」四阶段推进；<strong>计算机基础（组成原理 + 操作系统 + 网络三门合一）、前端开发、Python、数据库各按大学一学期体量排 20 章</strong>，其余方向各 12 章。第 1 章都从「你手上就有的东西」开始：前端是「用记事本写出第一个网页、双击就能看到」，计算机基础是「按下开机键之后发生了什么」，嵌入式是「点亮第一个 LED」，AI 是「20 行代码预测房价」。</p>
-        <ul><li>每章 3-4 节精讲 + 1 道自测，命令与代码复制就能跑</li><li>每章有「常见故障」与排查步骤，最后一章都是带验收清单的综合实战</li><li>224 章 · 927 个知识点 · 224 道自测题 · 42.2 万字</li></ul>
+        <p>计算机基础、前端、后端、<strong>Python 编程</strong>、数据库、中间件与高并发、大数据、云原生、云计算、工程效能、网络安全、测试、算法、客户端、嵌入式、AI。所有方向都从零基础起步、按「认识 → 熟悉 → 掌握 → 精通」四阶段推进；<strong>计算机基础（组成原理 + 操作系统 + 网络三门合一）、前端开发、后端开发、Python、数据库各按大学一学期体量排 20 章</strong>，其余方向各 12 章。第 1 章都从「你手上就有的东西」开始：前端是「用记事本写出第一个网页、双击就能看到」，计算机基础是「按下开机键之后发生了什么」，嵌入式是「点亮第一个 LED」，AI 是「20 行代码预测房价」。</p>
+        <ul><li>每章 3-4 节精讲 + 1 道自测，命令与代码复制就能跑</li><li>每章有「常见故障」与排查步骤，最后一章都是带验收清单的综合实战</li><li>232 章 · 958 个知识点 · 232 道自测题 · 44.7 万字</li></ul>
       </div>
       <div class="card">
         <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.4"/><path d="M12 3v3.2M12 17.8V21M3 12h3.2M17.8 12H21M5.6 5.6l2.3 2.3M16.1 16.1l2.3 2.3M18.4 5.6l-2.3 2.3M7.9 16.1l-2.3 2.3"/></svg></div>
@@ -551,20 +557,22 @@ EOF</div>
         </dl>
         <div class="dl-hash">
           <span class="lab">SHA256</span>
-          <code id="dlSha">5ceba86988411a711de065810f2763a8598366571677ac23a3c81474a72e57e5</code>
+          <code id="dlSha">89f6d2ec6f831f39ba3ed56c8561203a9b5c7e610c7ad01cfa2a5bcfa408d7f1</code>
           <button type="button" data-copy-hash>复制</button>
         </div>
         <p class="dl-verify">下载后校验：把安装包放到任意目录，执行 <code>certutil -hashfile 文件名 SHA256</code>，输出值与上面一致，说明文件没被改动过。</p>
-        <a class="btn btn-primary dl-btn" id="dlBtn" href="https://gh-proxy.com/https://github.com/Wangweixu313/kinglinux-site/releases/download/v1.5.1/KingLinux-Setup-1.5.1.exe">
+        <a class="btn btn-primary dl-btn" id="dlBtn" href="https://gh-proxy.com/https://github.com/Wangweixu313/kinglinux-site/releases/download/v1.6.0/KingLinux-Setup-1.6.0.exe">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v11m0 0l-4-4m4 4l4-4"/><path d="M5 20h14"/></svg>
           下载安装包
         </a>
-        <p class="dl-nodes">下载不通就换节点：
-          <a data-node="gh-proxy" href="https://gh-proxy.com/https://github.com/Wangweixu313/kinglinux-site/releases/download/v1.5.1/KingLinux-Setup-1.5.1.exe">镜像一</a>
-          <a data-node="ghfast" href="https://ghfast.top/https://github.com/Wangweixu313/kinglinux-site/releases/download/v1.5.1/KingLinux-Setup-1.5.1.exe">镜像二</a>
-          <a data-node="ghproxy" href="https://ghproxy.net/https://github.com/Wangweixu313/kinglinux-site/releases/download/v1.5.1/KingLinux-Setup-1.5.1.exe">镜像三</a>
-          <a data-node="github" href="https://github.com/Wangweixu313/kinglinux-site/releases/download/v1.5.1/KingLinux-Setup-1.5.1.exe">GitHub 直连</a>
+        <p class="dl-nodes">下载节点（绿点=当前可连，点任意一个都能下）：
+          <a data-node="gh-proxy" href="https://gh-proxy.com/https://github.com/Wangweixu313/kinglinux-site/releases/download/v1.6.0/KingLinux-Setup-1.6.0.exe">镜像一<i class="dot"></i></a>
+          <a data-node="ghfast" href="https://ghfast.top/https://github.com/Wangweixu313/kinglinux-site/releases/download/v1.6.0/KingLinux-Setup-1.6.0.exe">镜像二<i class="dot"></i></a>
+          <a data-node="ghproxy" href="https://ghproxy.net/https://github.com/Wangweixu313/kinglinux-site/releases/download/v1.6.0/KingLinux-Setup-1.6.0.exe">镜像三<i class="dot"></i></a>
+          <a data-node="github" href="https://github.com/Wangweixu313/kinglinux-site/releases/download/v1.6.0/KingLinux-Setup-1.6.0.exe">GitHub 直连<i class="dot"></i></a>
+          <a href="javascript:void(0)" id="dlCopy">复制地址</a>
         </p>
+        <p class="dl-help" id="dlHelp">正在检测节点…</p>
         <p class="dl-note" id="dlNote">安装包与主程序均已做数字签名（发布者 Wangweixu313）；若系统仍提示“未知发布者”，选“更多信息 → 仍要运行”即可</p>
       </div>
       <div class="dl-side">
@@ -713,6 +721,63 @@ EOF</div>
       }
     })
     .catch(function(){ /* 静默降级：按钮已指向 release 直链，静态信息照常可用 */ });
+
+  /* 下载节点自检：绿点=当前可连，主按钮自动切到第一个可用镜像 */
+  (function(){
+    var btn = document.getElementById("dlBtn");
+    if(!btn) return;
+    var NODES = [["gh-proxy","https://gh-proxy.com/"],["ghfast","https://ghfast.top/"],["ghproxy","https://ghproxy.net/"],["github","https://github.com/"]];
+    var links = {};
+    document.querySelectorAll(".dl-nodes a[data-node]").forEach(function(a){ links[a.getAttribute("data-node")] = a; });
+    var help = document.getElementById("dlHelp");
+    function rawOf(){
+      var h = btn.getAttribute("href") || "";
+      var m = h.match(/https:\/\/github\.com\/.+/);
+      return m ? m[0] : h;
+    }
+    function ping(u){
+      return new Promise(function(res){
+        var ctl = ("AbortController" in window) ? new AbortController() : null;
+        var done = false;
+        var t = setTimeout(function(){ if(!done){ done = true; if(ctl) ctl.abort(); res(false); } }, 5000);
+        var opt = {mode:"no-cors", cache:"no-store"};
+        if(ctl) opt.signal = ctl.signal;
+        fetch(u, opt).then(function(){ if(!done){ done = true; clearTimeout(t); res(true); } })
+          .catch(function(){ if(!done){ done = true; clearTimeout(t); res(false); } });
+      });
+    }
+    function mark(k, ok){
+      var a = links[k]; if(!a) return;
+      a.classList.remove("node-ok","node-bad");
+      a.classList.add(ok ? "node-ok" : "node-bad");
+    }
+    function run(){
+      var raw = rawOf();
+      Promise.all(NODES.map(function(n){
+        return ping(n[1]).then(function(ok){ mark(n[0], ok); return {k:n[0], b:n[1], ok:ok}; });
+      })).then(function(rs){
+        rs.forEach(function(r){ if(links[r.k]) links[r.k].href = (r.k === "github") ? raw : r.b + raw; });
+        var live = rs.filter(function(r){ return r.ok && r.k !== "github"; });
+        var name = {"gh-proxy":"镜像一","ghfast":"镜像二","ghproxy":"镜像三"};
+        if(live.length){
+          btn.href = live[0].b + raw;
+          if(help) help.innerHTML = "当前可用：<b>" + name[live[0].k] + "</b>（已自动设为主按钮）· 约 79 MB，慢就换另一个绿点";
+        }else{
+          btn.href = NODES[0][1] + raw;
+          if(help) help.innerHTML = "三个镜像此刻都不通（网络或上游抖动），点「复制地址」用迅雷/IDM 试，或稍后刷新";
+        }
+      });
+    }
+    var cp = document.getElementById("dlCopy");
+    if(cp) cp.addEventListener("click", function(){
+      var u = btn.getAttribute("href") || "";
+      var done = function(){ cp.textContent = "已复制"; setTimeout(function(){ cp.textContent = "复制地址"; }, 1600); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(u).then(done).catch(function(){ window.prompt("复制这个地址：", u); });
+      }else{ window.prompt("复制这个地址：", u); }
+    });
+    setTimeout(run, 60);
+  })();
 
   /* 复制 SHA256 */
   var hashBtn = document.querySelector("[data-copy-hash]");
