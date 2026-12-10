@@ -1,5 +1,5 @@
 {
-  "version": 2026121013,
+  "version": 2026121014,
   "updated": "2026-12-10",
   "packs": [
     {
@@ -14,8 +14,8 @@
     },
     {
       "kind": "course",
-      "file": "course-2026121013.json.gz",
-      "sha256": "40fe2d3812c88e24737241513cab0d69af487dca40e170bff668dc2d06371297",
+      "file": "course-2026121014.json.gz",
+      "sha256": "77d8ce6e8e632b5c91bddffba219250b0cf2ec2b6905558749c6d7d367a361a2",
       "dirs": [
         "cs",
         "frontend",
@@ -34,7 +34,7 @@
         "embedded",
         "ai"
       ],
-      "version": 2026121013
+      "version": 2026121014
     }
   ]
 }
